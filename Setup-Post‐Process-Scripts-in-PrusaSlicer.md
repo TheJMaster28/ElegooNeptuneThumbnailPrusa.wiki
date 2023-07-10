@@ -1,5 +1,7 @@
 ## How to Setup PrusaSlicer for Post-Process Scripts
 
+### - Make sure PrusaSlicers are set to 'Expert' mode to see all settings
+
 ### - Go to Printer Settings -> G-code thumbnails setting and change to '200x200'
 
 ![](https://github.com/TheJMaster28/ElegooNeptuneThumbnailPrusa/blob/main/images/thumbnail_settings.png)
